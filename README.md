@@ -89,7 +89,7 @@ Heavier vehicles and vehicles with larger engines generally had lower fuel effic
 
 ## Modeling and Evaluation
 
-Multiple Linear Regression provides an interpretable baseline. Random Forest Regression captures nonlinear relationships and interactions. The dataset is split using `random_state=42`, and preprocessing is fitted within each training fold. Origin is one-hot encoded. The Random Forest uses 100 trees and `random_state=42`; no hyperparameter tuning was performed.
+Multiple Linear Regression provides an interpretable baseline. Random Forest Regression captures nonlinear relationships and interactions. The dataset is split using `random_state=42`, and preprocessing is fitted within each training fold. Origin is one-hot encoded. The Random Forest uses 100 trees and `random_state=42`. No hyperparameter tuning was performed.
 
 | Model and evaluation | R² | MAE (MPG) | RMSE (MPG) |
 |---|---:|---:|---:|
@@ -206,8 +206,8 @@ Run all cells in order. Internet access is required to retrieve the dataset. Sav
 
 | Team member | Primary responsibility |
 |---|---|
-| Lernik Avetisyan | Introduction and Data Loading; Exploratory Data Analysis; Model Analysis |
-| Tejasvika Mukundh | Data Cleaning and Preparation; Model Selection; Conclusion and Recommendations |
+| Lernik Avetisyan | Introduction and Data Loading, Exploratory Data Analysis, Model Analysis |
+| Tejasvika Mukundh | Data Cleaning and Preparation, Model Selection, Conclusion and Recommendations |
 
 Both team members reviewed the final project materials. Original team repository: [AAI_500-501](https://github.com/tejasvika-m/AAI_500-501).
 
