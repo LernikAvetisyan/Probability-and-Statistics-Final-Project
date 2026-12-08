@@ -18,7 +18,7 @@
 
 This repository presents the completed AAI 500 final team project from the University of San Diego. The project applies statistical analysis and machine learning to investigate the relationship between vehicle characteristics and fuel efficiency, measured in miles per gallon (MPG).
 
-The original team consisted of Lernik Avetisyan and Tejasvika Mukundh. This personal portfolio edition preserves the original executed notebook and acknowledges the contributions of both team members.
+The original team consisted of Lernik Avetisyan and Tejasvika Mukundh. This personal portfolio edition preserves the original executed notebook, final technical report, and presentation and acknowledges the contributions of both team members.
 
 ## Research Question
 
@@ -139,6 +139,9 @@ These values characterize predictive contributions within the fitted model, not 
 
 ```text
 Probability-and-Statistics-Final-Project/
+├── docs/
+│   ├── Final-Project-Report-Team-9.pdf
+│   └── Final-Project-Presentation-Team-9.pptx
 ├── notebooks/
 │   └── Auto_MPG_Final_Project.ipynb
 ├── README.md
@@ -148,6 +151,19 @@ Probability-and-Statistics-Final-Project/
 ```
 
 The [executed notebook](notebooks/Auto_MPG_Final_Project.ipynb) includes all six project sections, saved outputs, figures, and explanations.
+
+## Project Documents
+
+The original final project deliverables, dated October 19, 2026, are available in the `docs/` folder.
+
+| Document | Description |
+|---|---|
+| [Final Project Report (PDF)](docs/Final-Project-Report-Team-9.pdf) | 40-page technical report covering methodology, statistical analysis, model evaluation, conclusions, and the executed notebook appendix. |
+| [Final Project Presentation (PowerPoint)](docs/Final-Project-Presentation-Team-9.pptx) | 13-slide presentation summarizing the project workflow, exploratory visualizations, regression results, and recommendations. |
+
+Both documents preserve the original team attribution and submitted content.
+
+---
 
 ## Installation and Execution
 
